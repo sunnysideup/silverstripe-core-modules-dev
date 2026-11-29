@@ -19,6 +19,7 @@
         "sunnysideup/classname-fixer": "dev-main",
         "sunnysideup/gitignore": "dev-main",
         "sunnysideup/spring-clean-recipe": "dev-main",
+        "sunnysideup/database-share-clean-up": "dev-main",
         "sunnysideup/migrate-from-fqcn-to-short-tablename": "dev-main",
         "sunnysideup/security-advisories": "dev-latest"
     },
