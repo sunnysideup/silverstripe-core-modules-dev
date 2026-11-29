@@ -8,17 +8,19 @@
     ],
     "license": "BSD-3-Clause",
     "require": {
-        "silverstripe/framework": "^5",
-        "silverleague/ideannotator": "^3.6",
-        "sunnysideup/sswebpack_engine_only": "5.x-dev",
-        "sunnysideup/delete-members": "5.x-dev",
-        "sunnysideup/vardump": "5.x-dev",
-        "sunnysideup/templateoverview": "5.x-dev",
-        "sunnysideup/typography": "5.x-dev",
-        "sunnysideup/cleanup-tables": "5.x-dev",
-        "sunnysideup/gitignore": "5.x-dev",
-        "sunnysideup/spring-clean-recipe": "5.x-dev",
-        "sunnysideup/database-share-clean-up": "5.x-dev",
+        "silverstripe/framework": "^6",
+        "sunnysideup/sswebpack_engine_only": "dev-main",
+        "silverleague/ideannotator": "^4",
+        "sunnysideup/delete-members": "dev-main",
+        "sunnysideup/vardump": "dev-main",
+        "sunnysideup/templateoverview": "dev-main",
+        "sunnysideup/typography": "dev-main",
+        "sunnysideup/cleanup-tables": "dev-main",
+        "sunnysideup/classname-fixer": "dev-main",
+        "sunnysideup/gitignore": "dev-main",
+        "sunnysideup/spring-clean-recipe": "dev-main",
+        "sunnysideup/database-share-clean-up": "dev-main",
+        "sunnysideup/migrate-from-fqcn-to-short-tablename": "dev-main",
         "sunnysideup/security-advisories": "dev-latest"
     },
     "autoload": {
@@ -27,8 +29,7 @@
         }
     },
     "suggests": {
-        "silverstripe/standards": "Great, but phpstan/phpstan causes issues!",
-        "phpunit/phpunit": "^11.3"
+        "silverstripe/standards": "Great, but phpstan/phpstan causes issues!"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
