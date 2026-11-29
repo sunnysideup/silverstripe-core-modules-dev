@@ -18,6 +18,7 @@
         "sunnysideup/cleanup-tables": "5.x-dev",
         "sunnysideup/gitignore": "5.x-dev",
         "sunnysideup/spring-clean-recipe": "5.x-dev",
+        "sunnysideup/database-share-clean-up": "5.x-dev",
         "sunnysideup/security-advisories": "dev-latest"
     },
     "autoload": {
