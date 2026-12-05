@@ -8,11 +8,9 @@
 [![License](https://poser.pugx.org/sunnysideup/core-modules-dev/license)](https://packagist.org/packages/sunnysideup/core-modules-dev)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/core-modules-dev/d/monthly)](https://packagist.org/packages/sunnysideup/core-modules-dev)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/core-modules-dev/classes.xhtml)
+Require this module as a dev-only requirement in your composer file!
 
 ## Requirements
 
