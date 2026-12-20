@@ -21,6 +21,7 @@
     "sunnysideup/spring-clean-recipe": "dev-main",
     "sunnysideup/database-share-clean-up": "dev-main",
     "sunnysideup/migrate-from-fqcn-to-short-tablename": "dev-main",
+    "silverstripe/externallinks": "^4",
     "sunnysideup/security-advisories": "dev-latest"
   },
   "autoload": {
