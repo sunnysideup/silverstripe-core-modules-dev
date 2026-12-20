@@ -16,6 +16,12 @@ Require this module as a dev-only requirement in your composer file!
 
 See [composer.json](composer.json) for details.
 
+External broken link reporting is provided by `silverstripe/reports` 6.3 and
+later. Do not install `silverstripe/externallinks` alongside it: both modules
+declare the same database tables. When migrating existing external-link reports,
+configure Silverstripe's `classname_value_remapping` for their three models and
+run a populated database build.
+
 ### Suggested modules
 
 See [composer.json](composer.json) for details.
